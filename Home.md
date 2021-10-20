@@ -3,7 +3,8 @@
 ## 使い方
 1. 復元したいチケットがあるプロジェクトのActivityタブを開きます。
 1. SidebarのTrashed Issuesにチェックを入れてApplyを押すと、削除されたIssueが表示されます。
-1. 復元したいIssueのリンクをクリックし、Issueの詳細画面でRestoreをクリックすると復元します。
+1. 復元したいIssueのリンクをクリックして詳細画面を開きます。
+1. Restoreをクリックすると復元します。
 
 **Note:**
 * subtasksが登録されたIssueを削除した場合、Parent taskとsubtasksのissuesをそれぞれ復元すると、Parentとsubtasksの繋がりも復元します。  
