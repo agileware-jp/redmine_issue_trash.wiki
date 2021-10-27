@@ -12,7 +12,4 @@
 
 **Note:**
 
-* subtasksが登録されたIssueを削除した場合、Parent taskとsubtasksのissuesをそれぞれ復元すると、Parentとsubtasksの繋がりも復元します。  
-    * Parent taskを復元した場合に、勝手にsubtasksを復元する事はありません。
-    * 同様に、subtaskを復元した場合に、勝手にParent taskを復元することはありません。
-* Related issuesの繋がりは復元されません。
+subtasksやRelated issuesの繋がりは基本的に復元されません。
