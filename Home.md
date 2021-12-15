@@ -14,4 +14,4 @@ Once this plugin is installed, you will be able to restore deleted Issues.
 
 * The connection between subtasks and related issues is basically not restored.
 * To view/restore tickets deleted by others, you need to have "View Trashed Issues" permission.  
-You can view/delete your own deleted tickets without this permission.
+You can view/restore your own deleted tickets without this permission.
