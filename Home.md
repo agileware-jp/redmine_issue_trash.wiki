@@ -1,18 +1,17 @@
-このプラグインをインストールすると削除したIssueを復元することが出来ます。
+Once this plugin is installed, you will be able to restore deleted Issues.
 
-## 使い方
-1. 復元したいチケットがあるプロジェクトのActivityタブを開きます。
+## How to Use
+1. Open the "Activity" tab of the project whose Issue you want to restore.
    ![procedure1](./images/procedure1.png)
-1. SidebarのTrashed Issuesにチェックを入れてApplyを押すと、削除されたIssueが表示されます。
+1. Check the "Trashed Issues" checkbox in the Sidebar and then click "Apply" to display any deleted Issues.
    ![procedure2](./images/procedure2.png)
-1. 復元したいIssueのリンクをクリックして詳細画面を開きます。
+1. Click the link of the Issue you want to restore to view its details.
    ![procedure3](./images/procedure3.png)
-1. Restoreをクリックすると復元します。
+1. Click "Restore" to restore the Issue.
    ![procedure4](./images/procedure4.png)
 
 **Note:**
 
-* subtasksやRelated issuesの繋がりは基本的に復元されません。
-* 他の人が削除したチケットを閲覧/復元するには「削除されたチケットの閲覧」権限が必要です。  
-「管理＞ロールと権限」で必要なロールに権限を付与してください。  
-なお、自身が削除したチケットはこの権限がなくても閲覧/削除できます。
+* The connection between subtasks and related issues is basically not restored.
+* To view/restore tickets deleted by others, you need to have "View Trashed Issues" permission.  
+You can view/delete your own deleted tickets without this permission.
